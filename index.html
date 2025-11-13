@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenta Snikers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #eef2f3;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #003366; /* CONTRASTE */
+            color: white;
+            text-align: center; /* ALINEACIÓN */
+            padding: 20px 0;
+        }
+
+        /* Menú */
+        nav {
+            background-color: #004080;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin: 0 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #0059b3;
+        }
+
+        /* Contenedor general */
+        .container {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        /* Secciones */
+        section h2 {
+            text-align: center;
+            color: #003366;
+        }
+
+        /* Productos */
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .product {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 280px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .product a {
+            color: #004080;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .product a:hover {
+            color: #0059b3;
+        }
+
+        /* Artículo */
+        article {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        article img {
+            display: block;
+            margin: 0 auto;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        /* Formulario */
+        .form-container {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+
+        .form-container input, .form-container textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-container button {
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-right: 10px;
+        }
+        .form-container button:hover {
+            background-color: #004080;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #00264d;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Fenta Snikers</h1>
+        <p>Tu mejor opción en tenis para correr y vestir con estilo</p>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#articulo">Artículo</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Contenido -->
+    <div class="container">
+
+        <!-- Productos -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="product-container">
+
+                <!-- Yeezy -->
+                <div class="product">
+                    <img src= "img/YEEZY.jpg"YEEZY.jpg" alt="Yeezy Boost 350 V2 Yecheil en uso">
+                    <h3>Yeezy Boost 350 V2 Yecheil</h3>
+                    <p>Tenis de estilo moderno y cómodo, ideales para quienes buscan destacar con diseño y confort. Su tejido multicolor y suela Boost ofrecen una combinación perfecta de estilo y amortiguación.</p>
+                    <p><a href="https://stockx.com/" target="_blank">Compra ahora en StockX</a></p>
+                </div>
+
+                <!-- Nike -->
+                <div class="product">
+                    <img src= "img/nike.pegasus.webp"nike.pegasus.webp" alt="Nike Air Zoom Pegasus 40 en uso">
+                    <h3>Nike Air Zoom Pegasus 40</h3>
+                    <p>Perfectos para correr con comodidad. Amortiguación suave, retorno de energía y un diseño aerodinámico para atletas exigentes.</p>
+                    <p><a href="https://www.nike.com/mx/t/air-zoom-pegasus-40-tenis-running" target="_blank">Ver en Nike</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artículo -->
+        <section id="articulo">
+            <article>
+                <h2>Nike Air Zoom Pegasus 40: Comodidad para Correr</h2>
+                <img src= "img/nike.pegasus.webp"nike.pegasus.webp" alt="Nike Air Zoom Pegasus 40 Detalle">
+                <p>Los <strong>Nike Air Zoom Pegasus 40</strong> son una de las mejores opciones para corredores que buscan 
+                comodidad, soporte y ligereza. Su diseño cuenta con amortiguación React Foam y cápsulas Zoom Air en la parte delantera 
+                y el talón, proporcionando una sensación de suavidad y retorno de energía en cada paso. Además, su malla transpirable 
+                mantiene el pie fresco durante carreras largas. Perfectos para entrenamientos diarios o competencias.</p>
+            </article>
+        </section>
+
+        <!-- Formulario -->
+        <section id="contacto" class="form-container">
+            <h2>Atención al Cliente</h2>
+            <form action="submit_form.php" method="POST">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="pedido">Número de Pedido:</label>
+                <input type="text" id="pedido" name="pedido" required>
+                
+                <label for="consulta">Consulta sobre tu compra:</label>
+                <textarea id="consulta" name="consulta" rows="4" required></textarea>
+                
+                <div style="text-align:center;">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Borrar</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Desarrollado por: Luis Eduardo Gutiérrez Romero</p>
+        <p>© 2025 Fenta Snikers - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
